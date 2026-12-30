@@ -2,7 +2,7 @@ module github.com/kubernetes-csi/external-resizer
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/container-storage-interface/spec v1.11.0
